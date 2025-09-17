@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+}
+
+
+:root{
+    --brand-color:#5128c6;
+}
+
+
+
+
+.check{
+    /* width: 36px;
+    height:36px; */
+    /* accent-color: red; */
+    /* accent-color: red */
+    /* display: none; */
+    position: absolute;
+    opacity: 0;
+
+}
+/* .checking{
+    color: aqua;
+} */
+ #checkbox{
+    background-color: rgb(0, 255, 47);
+ }
+
+
+
+#checkbox:checked + label{
+    /* color: green; */
+    background-color: var(--brand-color);
+}
+
+
+
+
+
+/* ye galat tarika hai  
+:checked , #checkbox + label{
+    color: green;
+} */
+
+
+#checkbox:focus + label{
+    /* color: green; */
+    border-color: var(--brand-color);
+    outline: 3px solid #cfbfff;
+}
+
+#checkbox:focus + label, label:active{
+    /* color: green; */
+    border-color: var(--brand-color);
+    outline: 3px solid #cfbfff;
+}
+
+
+
+
+.checkbox-container label{
+    /* background-color: red; */
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    /* background-color: white; */
+    justify-content: center;
+    /* position: relative;
+    background-color: white;
+   */
+    
+    
+    
+
+}
+.checkbox-container label:hover{
+
+    border-color: var(--brand-color);
+}
+.checkbox-container label i{
+    color: white;
+}
